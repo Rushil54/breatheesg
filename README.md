@@ -4,7 +4,7 @@ A Django REST + React prototype that ingests emissions data from three enterpris
 
 ## Live Demo
 
-🌐 **Deployed URL:** [See submission email]
+🌐 **Deployed URL:** https://breatheesg-r44w.onrender.com
 
 **Demo credentials:**
 - Username: `analyst` | Password: `breathe2024`
