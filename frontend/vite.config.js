@@ -14,5 +14,6 @@ export default defineConfig({
   build: {
     outDir: '../backend/static/frontend',
     emptyOutDir: true,
-  }
+  },
+  base: '/static/frontend/',
 })
