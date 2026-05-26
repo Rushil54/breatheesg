@@ -1,0 +1,49 @@
+.audit-log-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.audit-log-page .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.audit-log-page .subtitle {
+  color: var(--text-muted);
+  margin-top: 0.5rem;
+}
+
+.audit-log-page .filters select {
+  min-width: 200px;
+}
+
+.audit-log-page .time-col {
+  white-space: nowrap;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.audit-detail {
+  background: var(--bg);
+  padding: 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-family: monospace;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: var(--text-secondary);
+  margin: 0;
+  border: 1px solid var(--border);
+  max-width: 400px;
+  overflow-x: auto;
+}
+
+.error-message {
+  background-color: rgba(239, 68, 68, 0.1);
+  color: var(--status-flagged);
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid rgba(239, 68, 68, 0.2);
+}
